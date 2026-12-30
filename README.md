@@ -133,48 +133,13 @@ I started in 2025, but I'm building for the long haul. This is just the beginnin
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=carlosdeugandaa&bg_color=0D1117&color=60A5FA&line=2563EB&point=93C5FD&area=true&hide_border=true&border_radius=12)
 
 ---
-
 ## 🚀 Featured Projects
 
-### BitLinux Agency
-**Tech:** PHP · JavaScript · React · Tailwind CSS  
-**Status:** 🟢 Production
-
-BitLinux is a modern digital agency helping businesses establish their online presence. We build websites, SaaS products, mobile applications, and brand identities that stand out.
-
-*Key features:*
-- Custom web development for businesses
-- Scalable SaaS product architecture
-- Mobile-first responsive design
-- Brand identity and digital strategy
-- Performance-optimized solutions
-
-[🔗 Live Demo](https://bitlinux.com) · [📂 GitHub](https://github.com/carlosdeugandaa/bitlinux)
-
----
-
-### UGKuGround
-**Tech:** PHP · MySQL · Tailwind CSS · JavaScript  
-**Status:** 🟡 Beta
-
-UGKuGround is a community blogging platform designed for Uganda. It empowers voices across the nation by providing a space for storytelling, community engagement, and knowledge sharing.
-
-*Key features:*
-- User authentication and profiles
-- Content publishing and management
-- Community creation and moderation
-- Responsive, accessible interface
-- Localized content and community focus
-
-[🔗 Live Demo](https://ugkuground.com) · [📂 GitHub](https://github.com/carlosdeugandaa/ugkuground)
-
----
-
-### Mama Kit
+### MamaCycle
 **Tech:** React Native · Node.js · Firebase · Expo  
 **Status:** ❤️ Health
 
-Mama Kit is a women's health application designed to provide accessible, reliable health information and support. It empowers women to take control of their health journey.
+MamaCycle (formerly Mama Kit) is a women's health application designed to provide accessible, reliable health information and support. It empowers women to take control of their health journey.
 
 *Key features:*
 - Period tracking and health insights
@@ -183,10 +148,114 @@ Mama Kit is a women's health application designed to provide accessible, reliabl
 - Push notifications and reminders
 - Offline mode for accessibility
 
-[🔗 Live Demo](https://mamakit.com) · [📂 GitHub](https://github.com/carlosdeugandaa/mamakit)
+[🔗 Live Demo](https://mamacycle.com) · [📂 GitHub](https://github.com/carlosdeugandaa/mamacycle)
 
 ---
 
+### DukkaStore
+**Tech:** Next.js · TypeScript · Tailwind CSS · Supabase · Vercel  
+**Status:** 🟢 Live
+
+DukkaStore is a modern e-commerce storefront built for Ugandan businesses — fast, mobile-first, and ready for MoMo and WhatsApp orders.
+
+*Key features:*
+- Clean product catalogue and cart
+- MoMo & WhatsApp order flow
+- Admin dashboard for products and orders
+- Mobile-first, low-bandwidth friendly
+- Built with Next.js + Supabase + Vercel
+
+[🔗 Live Demo](https://dukkastore.vercel.app/) · [📂 GitHub](https://github.com/carlosdeugandaa/dukkastore)
+
+---
+
+### termux-ai-builder
+**Tech:** Python · Groq API · Git · Android Termux  
+**Status:** 🟢 Public · MIT
+
+A lightweight, phone-friendly AI coding agent for Termux, Linux, and macOS. Bring your own Groq API key — inspect any Git repo, get safe JSON plans, apply approved changes, update NOTES.md, and commit/push with approval.
+
+*Key features:*
+- Works on Termux, Linux, macOS
+- Safe by default: path validation, secret blocking, allowlists
+- Backups, task branches, approval gates
+- Append-only NOTES.md journal
+- Repair flow for build/runtime errors
+- Public and MIT-licensed — clone, fork, use
+
+[📂 GitHub](https://github.com/carlosdeugandaa/termux-ai-builder) · [📄 README](https://github.com/carlosdeugandaa/termux-ai-builder#readme)
+
+---
+
+### Business Starter
+**Tech:** Next.js · TypeScript · Tailwind CSS · Vercel  
+**Status:** 🟡 In Development · Coming Soon
+
+Business Starter is a commercial product line of ready-made business applications and website templates built first for Uganda and later for other markets.
+
+*Planned / in progress:*
+- Business Website template
+- School Management System
+- eCommerce System
+- Developer Edition (downloadable source code)
+- Future no-code Business Owner Edition
+
+[🔗 Sales Website (Preview)](https://business-starter-templates.vercel.app)
+
+---
+
+### DashSpot Analytics
+**Tech:** *(to be confirmed)*  
+**Status:** 🟡 Coming Soon
+
+DashSpot is an analytics software product in development — focused on clear, actionable insights for small businesses.
+
+*Planned:*
+- Simple dashboards
+- Sales and order insights
+- Lightweight, mobile-friendly
+- Built for Ugandan businesses
+
+*Details coming soon.*
+
+---
+
+### Template Engine
+**Tech:** *(to be confirmed)*  
+**Status:** 🟡 Coming Soon
+
+A reusable template engine and starter system that powers Business Starter products — configurable themes, layouts, and modules for fast business launches.
+
+*Details coming soon.*
+
+---
+
+### AI-Powered Website Template Maker
+**Tech:** *(to be confirmed)*  
+**Status:** 🟡 Coming Soon
+
+An AI-powered tool to generate website templates quickly — describe a business, get a ready-to-use template.
+
+*Details coming soon.*
+
+---
+
+### Personal Portfolio
+**Tech:** React · Tailwind CSS · Framer Motion · Vite  
+**Status:** ✨ Live
+
+My personal portfolio website — a showcase of my work, skills, and design philosophy.
+
+*Key features:*
+- Project showcase with case studies
+- Skills and expertise section
+- Resume and contact functionality
+- Smooth animations and interactions
+- Responsive, accessible design
+
+[🔗 Live Demo](https://carlosdeuganda.dev) · [📂 GitHub](https://github.com/carlosdeugandaa/portfolio)
+
+---
 ### Personal Portfolio
 **Tech:** React · Tailwind CSS · Framer Motion · Vite  
 **Status:** ✨ Live
